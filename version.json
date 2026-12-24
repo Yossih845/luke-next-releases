@@ -1,7 +1,7 @@
 {
- "version": "0.9.2",
- "build": 13,
- "file": "luke-next-0.9.2.apk",
- "size": 32701928,
- "notes": "Android Auto asks before it reads: Hear them or Not now. New car lists with photos, tabs and headings. Luke's suggestion above the message box: forward with the note filled in, or Use reply."
+ "version": "0.9.3",
+ "build": 14,
+ "file": "luke-next-0.9.3.apk",
+ "size": 32767444,
+ "notes": "The bar at the bottom: Chats, Today, Ask Luke, Tasks, More. On a tablet a chat opens in the other half of the screen, beside your list."
 }
