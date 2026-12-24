@@ -1,7 +1,7 @@
 {
- "version": "0.9.0",
- "build": 11,
- "file": "luke-next-0.9.0.apk",
+ "version": "0.9.1",
+ "build": 12,
+ "file": "luke-next-0.9.1.apk",
  "size": 32695448,
- "notes": "Most of the web's chat features: a button back to the newest message, @ to where you were tagged, Telegram's pinned messages, Undo after deleting, answer part of a message. Look at files and cut a video before sending, paste pictures, emoji, words as you dictate. Forward to any contact, number or email. Better search and filters, and your recent chats without internet. Ready for Firebase notifications."
+ "notes": "While you record a voice note, bars follow your voice, and the app says so if it hears nothing. The screen stays on while a video plays and while you record."
 }
