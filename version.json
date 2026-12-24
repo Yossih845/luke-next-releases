@@ -1,7 +1,7 @@
 {
- "version": "0.8.1",
- "build": 10,
- "file": "luke-next-0.8.1.apk",
- "size": 32102392,
- "notes": "Sending videos and files: you see how far it is, you can stop it, big videos are made smaller first, and a lost connection is noticed instead of spinning forever. Voice messages show their volume as bars and keep playing when you leave the chat. Videos play right in the chat, and photos sent together show as one album you can swipe through."
+ "version": "0.9.0",
+ "build": 11,
+ "file": "luke-next-0.9.0.apk",
+ "size": 32695448,
+ "notes": "Most of the web's chat features: a button back to the newest message, @ to where you were tagged, Telegram's pinned messages, Undo after deleting, answer part of a message. Look at files and cut a video before sending, paste pictures, emoji, words as you dictate. Forward to any contact, number or email. Better search and filters, and your recent chats without internet. Ready for Firebase notifications."
 }
