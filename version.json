@@ -1,7 +1,7 @@
 {
- "version": "0.6.0",
- "build": 7,
- "file": "luke-next-0.6.0.apk",
- "size": 25226483,
- "notes": "Your Telegram folders as tabs. Tag people with @. See who saw your message. Select, forward and find messages, start new chats, GIFs, several files. A chat list with colour."
+ "version": "0.7.0",
+ "build": 8,
+ "file": "luke-next-0.7.0.apk",
+ "size": 28323487,
+ "notes": "Accounts: connect all your apps from here. Today, Follow-ups, Calendar, Tasks, Projects, Contacts, Ask Luke and Settings are now real app screens. In a chat: notes, earlier messages, swipe left to forward, read after a while."
 }
