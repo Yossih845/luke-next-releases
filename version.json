@@ -1,7 +1,7 @@
 {
- "version": "0.5.1",
- "build": 6,
- "file": "luke-next-0.5.1.apk",
- "size": 24896239,
- "notes": "The first update by button: tap Update to try it"
+ "version": "0.6.0",
+ "build": 7,
+ "file": "luke-next-0.6.0.apk",
+ "size": 25226483,
+ "notes": "Your Telegram folders as tabs. Tag people with @. See who saw your message. Select, forward and find messages, start new chats, GIFs, several files. A chat list with colour."
 }
