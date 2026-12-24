@@ -1,7 +1,7 @@
 {
- "version": "0.8.0",
- "build": 9,
- "file": "luke-next-0.8.0.apk",
- "size": 31545559,
- "notes": "Every page is now a real app screen: Company, Team chat, task boards and tables, Plan, Admin, plugins and more. Notifications also come when the app is closed. Trim a voice message before sending, put pinned chats in order, and Focus in the chat list."
+ "version": "0.8.1",
+ "build": 10,
+ "file": "luke-next-0.8.1.apk",
+ "size": 32102392,
+ "notes": "Sending videos and files: you see how far it is, you can stop it, big videos are made smaller first, and a lost connection is noticed instead of spinning forever. Voice messages show their volume as bars and keep playing when you leave the chat. Videos play right in the chat, and photos sent together show as one album you can swipe through."
 }
