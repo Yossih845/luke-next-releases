@@ -1,7 +1,7 @@
 {
- "version": "0.7.0",
- "build": 8,
- "file": "luke-next-0.7.0.apk",
- "size": 28323487,
- "notes": "Accounts: connect all your apps from here. Today, Follow-ups, Calendar, Tasks, Projects, Contacts, Ask Luke and Settings are now real app screens. In a chat: notes, earlier messages, swipe left to forward, read after a while."
+ "version": "0.8.0",
+ "build": 9,
+ "file": "luke-next-0.8.0.apk",
+ "size": 31545559,
+ "notes": "Every page is now a real app screen: Company, Team chat, task boards and tables, Plan, Admin, plugins and more. Notifications also come when the app is closed. Trim a voice message before sending, put pinned chats in order, and Focus in the chat list."
 }
