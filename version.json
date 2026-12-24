@@ -1,7 +1,7 @@
 {
- "version": "0.9.1",
- "build": 12,
- "file": "luke-next-0.9.1.apk",
- "size": 32695448,
- "notes": "While you record a voice note, bars follow your voice, and the app says so if it hears nothing. The screen stays on while a video plays and while you record."
+ "version": "0.9.2",
+ "build": 13,
+ "file": "luke-next-0.9.2.apk",
+ "size": 32701928,
+ "notes": "Android Auto asks before it reads: Hear them or Not now. New car lists with photos, tabs and headings. Luke's suggestion above the message box: forward with the note filled in, or Use reply."
 }
